@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+notebooks/data/processed/
+*.joblib
+*.pkl
+metrics_raw/

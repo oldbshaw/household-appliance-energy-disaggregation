@@ -1,0 +1,23 @@
+# Minimal schema / conventions for the pipeline
+datetime_format: "%Y-%m-%d %H:%M:%S"
+
+logs:
+  scenario_log_sheet: "scenario_log"
+  event_log_sheet: "event_log"
+
+metrics:
+  filename_timestamp_regex: "(?P<ts>\d{14})"
+  filename_scenario_regex: "^(?P<scenario>S\d+|M\d+)_"
+  default_chunk_seconds: 7.0
+  default_rows_per_chunk: 700
+
+columns:
+  metrics_keep:
+    - filename
+    - segment_num
+    - voltage_rms
+    - current_rms
+    - active_power
+    - reactive_power_fft
+    - reactive_power_time
+
